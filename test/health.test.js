@@ -5,6 +5,6 @@ const app = require('../server');
 test('GET /api/health returns 200 and status ok', async () => {
   await request(app)
     .get('/api/health')
-    .expect(500)
+    .expect(200)
     .expect({ status: 'ok' });
 });
